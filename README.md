@@ -59,6 +59,12 @@ A shop, a blog and a booking page have the same phone number in the footer. The 
 
 On day one the sign-in, the panel and the first site must already agree on a language and a name. One source made in advance means that the tenth site opens looking like yours.
 
+## Claude Code lives inside: finish it for yourself
+
+The twelve switches are a beginning. Opening hours, a banner by the calendar, a preview before saving: the Claude Code agent of this service adds the setting, and the sites pick it up.
+
+Tell it what you want in its Telegram bot, in plain words. It works only in the folder of this service and shows a preview, and you accept or refuse. A Claude subscription is needed, programming skills are not.
+
 ## What is inside
 
 - Three sets: APP, PLATFORM, DESIGN. Who you are, what is switched on, the defaults of the look.
