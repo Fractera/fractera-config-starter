@@ -37,13 +37,47 @@
 
 **One link installs it: the link to your fork of Fractera.** Paste it into Claude on your computer and the install window opens by itself. Fractera brings this repository along.
 
-[Get it free](#get-it-free) · [What it does](#what-the-multi-site-settings-starter-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
+[Get it free](#get-it-free) · [What it solves](#what-the-multi-site-settings-starter-solves) · [What is new](#what-is-new) · [Input and output](#input-and-output) · [Comparison](#compared-with-launchdarkly-and-flagsmith) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
 
 <p align="center">
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
-## What the multi-site settings starter does
+## What the multi-site settings starter solves
+
+The phone number changed, and it stands in the code of three sites. With this service it stands in one place, and the sites pick it up by themselves.
+
+A shop, a blog and a booking page have the same phone number in the footer. The number changes, you type it once, and in a few seconds all three show the new one.
+
+## What is new
+
+- **A version, a signal, a copy.** Sites hear a number and come for the rest, and they keep working when this service is off.
+- **Your choice survives updates.** It is a layer over the defaults, never mixed with them.
+- **People and agents share one door.** A screen for you, four MCP tools for them.
+
+## Why every Fractera server has it
+
+On day one the sign-in, the panel and the first site must already agree on a language and a name. One source made in advance means that the tenth site opens looking like yours.
+
+## What is inside
+
+- Three sets: APP, PLATFORM, DESIGN. Who you are, what is switched on, the defaults of the look.
+- Switches: twelve. Menu, sign-in, cookie banner, languages, theme and others.
+- Storage: defaults and a patch, JSON files. Your changes over the defaults.
+- Signal: HTTP to every subscriber. Only the number of the version.
+- Agents' door: MCP, without sessions. Describe, version, read, subscribe.
+- Screens: Next.js 16.2. Editors for search, header, footer, languages.
+
+## Input and output
+
+| Request | It takes | It returns |
+|---|---|---|
+| `PATCH /api/settings/<set>` | the change, owner only | the new version, and a signal goes to the sites |
+| `GET /api/settings/<set>` | the key of the node | the settings, defaults and changes joined |
+| POST /mcp, get_project_settings | a call from an agent | the same settings |
+| POST /mcp, subscribe | the address of a site | from now on it hears every change |
+
+## What you get
 
 - **One screen.** Languages, the name, search, pictures, the header, the footer and the cookie banner.
 - **Twelve switches,** from the top menu and sign-in to the language and theme buttons.
@@ -51,7 +85,20 @@
 - **A patch, not a copy.** Your changes lie over the defaults, so an update does not erase them.
 - **Open to agents.** The settings are read over MCP.
 
-For example: a shop, a blog and a booking page have the same phone number in the footer. The number changes, you type it once, and in a few seconds all three show the new one.
+## Compared with LaunchDarkly and Flagsmith
+
+|  | This starter | LaunchDarkly | Flagsmith |
+|---|---|---|---|
+| What it is for | the identity and parts of your sites | releases and experiments in products | flags and experiments in products |
+| Where it lives | your computer | their cloud | their cloud or your server |
+| Free of charge | without a limit | 5 connections, 1,000 users a month | 50,000 requests a month, 1 person |
+| Paid | none | by usage, $10 for each further connection | from $40 a month |
+| A flag for a part of the audience | no | yes | yes |
+| Name, SEO, menu, footer, languages | ready | to be built as flags | to be built as flags |
+
+The facts about the others are from their own pages, 24 December 2026.
+
+Showing a feature to 5% of users is the work of LaunchDarkly or Flagsmith.
 
 ## How it works
 
