@@ -59,7 +59,7 @@ A shop, a blog and a booking page have the same phone number in the footer. The 
 
 On day one the sign-in, the panel and the first site must already agree on a language and a name. One source made in advance means that the tenth site opens looking like yours.
 
-## Claude Code lives inside: finish it for yourself
+## A Claude Code agent lives inside: finish it for yourself
 
 The twelve switches are a beginning. Opening hours, a banner by the calendar, a preview before saving: the Claude Code agent of this service adds the setting, and the sites pick it up.
 
