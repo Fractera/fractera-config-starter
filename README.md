@@ -1,7 +1,7 @@
-# One settings screen for all your sites and apps
+# Multi-site settings starter: menus, languages and 12 switches in one place
 
 <p align="center">
-  <a href="https://fractera.ai/en/ai-workspace-architect"><img src="public/images/readme/one-settings-screen-for-all-your-sites.jpg" alt="Fractera | One settings screen for all your sites and apps" width="880"></a>
+  <a href="https://fractera.ai/en/starters/settings"><img src="public/images/readme/settings-starter.jpg" alt="Fractera | Multi-site settings starter: menus, languages and 12 switches in one place" width="880"></a>
 </p>
 
 **Change the menu once, and every site follows.** This service keeps the shared settings of a [Fractera](https://github.com/Fractera/web4-node-starter-kit) node: names, languages, search, the header, the footer and twelve switches.
@@ -37,13 +37,13 @@
 
 **One link installs it: the link to your fork of Fractera.** Paste it into Claude on your computer and the install window opens by itself. Fractera brings this repository along.
 
-[Get it free](#get-it-free) · [What it does](#what-it-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
+[Get it free](#get-it-free) · [What it does](#what-the-multi-site-settings-starter-does) · [Where it ends](#where-it-ends) · [What a new node starts with](#what-a-new-node-starts-with) · [For developers](#for-developers)
 
 <p align="center">
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
-## What it does
+## What the multi-site settings starter does
 
 - **One screen.** Languages, the name, search, pictures, the header, the footer and the cookie banner.
 - **Twelve switches,** from the top menu and sign-in to the language and theme buttons.
@@ -51,11 +51,13 @@
 - **A patch, not a copy.** Your changes lie over the defaults, so an update does not erase them.
 - **Open to agents.** The settings are read over MCP.
 
+For example: a shop, a blog and a booking page have the same phone number in the footer. The number changes, you type it once, and in a few seconds all three show the new one.
+
 ## How it works
 
 Every connected app subscribes. When you save, this service sends it the number of the new version, and the app comes for the settings itself. It keeps its own copy, so it goes on working when this service is off.
 
-More about it: [Self-hosted AI agent architecture](https://fractera.ai/en/ai-workspace-architect).
+The same starter told at length, with a call you can copy: [Multi-site settings starter](https://fractera.ai/en/starters/settings). The idea behind it: [Self-hosted AI agent architecture](https://fractera.ai/en/ai-workspace-architect).
 
 ## Where it ends
 
