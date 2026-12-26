@@ -43,9 +43,13 @@
   <a href="https://github.com/Fractera/web4-node-starter-kit/fork"><img src="https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif" alt="Fork Fractera on GitHub" width="400"></a>
 </p>
 
+<img align="left" width="150" height="164" src="public/images/readme/part.webp" alt="Fractera | What the multi-site settings starter solves">
+
 ## What the multi-site settings starter solves
 
 The phone number changed, and it stands in the code of three sites. With this service it stands in one place, and the sites pick it up by themselves.
+
+<br clear="left">
 
 A shop, a blog and a booking page have the same phone number in the footer. The number changes, you type it once, and in a few seconds all three show the new one.
 
@@ -55,13 +59,21 @@ A shop, a blog and a booking page have the same phone number in the footer. The 
 - **Your choice survives updates.** It is a layer over the defaults, never mixed with them.
 - **People and agents share one door.** A screen for you, four MCP tools for them.
 
+<img align="left" width="150" height="164" src="public/images/readme/ai-agent-orchestrator.webp" alt="Fractera | Why every Fractera server has it">
+
 ## Why every Fractera server has it
 
 On day one the sign-in, the panel and the first site must already agree on a language and a name. One source made in advance means that the tenth site opens looking like yours.
 
+<br clear="left">
+
+<img align="left" width="150" height="164" src="public/images/readme/claude-code-agents.webp" alt="Fractera | A Claude Code agent lives inside: finish it for yourself">
+
 ## A Claude Code agent lives inside: finish it for yourself
 
 The twelve switches are a beginning. Opening hours, a banner by the calendar, a preview before saving: the Claude Code agent of this service adds the setting, and the sites pick it up.
+
+<br clear="left">
 
 Tell it what you want in its Telegram bot, in plain words. It works only in the folder of this service and shows a preview, and you accept or refuse. A Claude subscription is needed, programming skills are not.
 
@@ -106,9 +118,13 @@ The facts about the others are from their own pages, 24 December 2026.
 
 Showing a feature to 5% of users is the work of LaunchDarkly or Flagsmith.
 
+<img align="left" width="150" height="164" src="public/images/readme/mobile.webp" alt="Fractera | How it works">
+
 ## How it works
 
 Every connected app subscribes. When you save, this service sends it the number of the new version, and the app comes for the settings itself. It keeps its own copy, so it goes on working when this service is off.
+
+<br clear="left">
 
 The same starter told at length, with a call you can copy: [Multi-site settings starter](https://fractera.ai/en/starters/settings). The idea behind it: [Self-hosted AI agent architecture](https://fractera.ai/en/ai-workspace-architect).
 
@@ -118,13 +134,21 @@ The same starter told at length, with a call you can copy: [Multi-site settings 
 - An app that was born as a separate one keeps its own settings and does not listen to this screen.
 - Colours and fonts of an app are its own and are chosen inside it, with [design skills](https://github.com/Fractera/fractera-design).
 
+<img align="left" width="150" height="164" src="public/images/readme/microservices-for-ai-agents.webp" alt="Fractera | How a native element differs from a custom one">
+
 ## How a native element differs from a custom one
 
 A native service does one job for all the apps of the node. A [custom app](https://github.com/Fractera/fractera-custom-item-starter) is a product for people, with its site, projects and a Mini App in Telegram. This repository is a native one: you do not open it as a separate product, your apps call it. Both kinds have their own code, address and Claude Code agent. The comparison side by side is in the [native template](https://github.com/Fractera/fractera-native-item-starter#how-a-native-element-differs-from-a-custom-one).
 
+<br clear="left">
+
+<img align="left" width="150" height="164" src="public/images/readme/launch-fork.webp" alt="Fractera | Get it free">
+
 ## Get it free
 
 You install Fractera, not this repository alone. Nine steps take you from Claude on your computer to your own Mini App in Telegram.
+
+<br clear="left">
 
 1. **Install Claude for your computer** — [claude.com/download](https://claude.com/download) — and sign in. You need the Pro plan
    or higher, which includes Claude Code.
@@ -155,9 +179,13 @@ Without Claude for the computer: install Claude Code CLI ([code.claude.com/docs/
 
 See a live node: **[fractera.ai](https://fractera.ai/en)**. The site itself runs on one.
 
+<img align="left" width="150" height="164" src="public/images/readme/launch-hero.webp" alt="Fractera | What a new node starts with">
+
 ## What a new node starts with
 
 The first start brings the core, your Personal HQ and eleven native services. Each has its own repository, and each can be taken, read and changed.
+
+<br clear="left">
 
 | Part | What it does |
 |---|---|
@@ -250,3 +278,4 @@ License: MIT.
 - **What an element does with it:** `get_project_settings` without `kind` carries `catalog` (or `null`); an element that follows
   CONFIG keeps it in its copy of the settings and draws the first tab of its header, «All projects», from it. With `kind` the answer
   has no catalog, as before.
+
